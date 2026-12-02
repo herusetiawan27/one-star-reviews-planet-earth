@@ -28,7 +28,7 @@ const MAX_CHARS = 280;
  * feature — the moon — is apparently not even included in the stay.
  */
 const LINE =
-  "1/5 stars. Brochure promised a pristine blue oasis; instead the locals paved half of it, seasoned the oceans with plastic, and charge extra for clean air. The moon is not included. No saucer parking. Would not abduct again.";
+  "1/5 stars. Brochure promised a pristine blue oasis; instead the locals paved half of it, seasoned the oceans with plastic, and charge extra for clean air. Moon sold separately. No saucer parking. Would not abduct again.";
 
 /**
  * Count Unicode code points rather than UTF-16 code units, so an
